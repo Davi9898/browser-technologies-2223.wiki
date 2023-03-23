@@ -56,3 +56,27 @@ Het Web laten 'breken' door features van het platform bewust uit te zetten. Imag
 
 Het doel van deze opdracht is om erachter komen dat je misschien aannames hebt die niet kloppen, en om je in te laten leven in de eindgebruiker.
 Omdat ik deze week ziek ben onderzoek ik twee features zelf. Helaas kan ik de presentaties niet bijwonen. 
+
+### JavaScript
+Ik onderzoek in dit gedeelte wat er gebeurt als je JavaScript niet aan hebt staan wanneer je als gebruiker op een website belandt. 
+
+### Hoe zet je JavaScript uit.
+
+1. Apps icon. (Google) Chrome. . If unavailable, swipe up from the center of the display then tap. Chrome. .
+2. Tap the. Menu icon. (upper-right).
+3. Tap. Settings. .
+4. From the Advanced section, tap. Site settings. .
+5. Tap. JavaScript. .
+6. Tap the. JavaScript switch. to turn on or off .
+
+Wanneer een gebruiker JavaScript niet uit heeft staan en de website is designed met progressive enhancement dan zou de gebruiker de website nog gewoon moeten kunnen gebruiken. Als de website niet volgens Progressive enhancement is designed dan vallen vele functies van de website uit. Je kan dit zien door bijvoorbeeld naar Youtube te gaan. Zo'n grote website als Youtube is eigenlijk al niet meer te bedienen als je JavaScript uit zet. Best slecht eigenlijk want het is een groot bedrijf. Developers moeten fallbacks hiervoor maken zodat bijvoorbeeld een carrousel een long list wordt of dat een form input validation de form gewoon verstuurd zonder validatie te returnen naar de gebruiker.
+
+### Content blockers en ad blockers: wat blokkeren ze precies?
+Content blockers en ad blockers zijn tools die er voor zorgen dat ongewilde content die verschijnt op websites die je bezoekt, geblockt worden. Ze proberen de gebruikerservaring te verbeteren van de gebruiker.
+**Adblockers** richten zich voornamelijk op adverterende content zoals: banners, pop-ups en video advertenties. De tools gebruiken filters die de code analyseren en elementen detecteren die een match tonen van patterns van adverterende content. Hierdoor zorgen ze ervoor dat de content geblocked wordt. 
+**Contentblockers** zijn een meer general block die zich richten op van alles: content(ads), scripts, cookies en trackers. Deze kunnen er voor zorgen dat je webpage slomer is of je privacy in gevaar brengen. Content blockers gebruiken meestal een blacklist of een whitelist om duidelijk te maken welke soorten content toegestaan zijn en welke niet.
+Allebei de blockers werken door het onderscheppen van web page requests en de responses hiervan modificeren. Het zijn vaak of browser extensies of applications.
+
+### Resources:
+https://developer.apple.com/documentation/safariservices/content_blocker_extensions
+https://www.pcmag.com/news/what-are-ad-blockers-and-how-do-they-work
