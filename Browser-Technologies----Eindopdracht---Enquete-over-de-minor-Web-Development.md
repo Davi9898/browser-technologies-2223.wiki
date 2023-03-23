@@ -5,17 +5,17 @@
 - Studentgegevens (naam + nummer) verplicht
 
 START Enquete
-------------------------------------------------------------------------------------------
+
 - Per vak 
 
 	- naam **INPUT**
 	- docent(en) **INPUT** 
 	- weken waarin je het vak deed **INPUT**
- -----------------------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
 	- beoordeling op schaal 1-10 van **DROPDOWN**
 	- lesstof (hoe moeilijk is het) **DROPDOWN**
 	- uitleg (hoe duidelijk is het uitgelegd) **DROPDOWN**
- -----------------------------------------------------------------------------------------
+ ///////////////////////////////////////////////////////////////////////
 	- eigen inzicht (hoe goed snap je het) **INPUT**
 	- Zorg ervoor dat de gebruiker niet teveel formuliervelden in 1 keer ziet.
 
