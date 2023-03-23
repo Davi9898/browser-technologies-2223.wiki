@@ -38,3 +38,12 @@ Al met al is het dus een goed idee om Progressive Enhancement in acht te nemen w
 ### Resources
 https://gds.blog.gov.uk/2013/10/21/how-many-people-are-missing-out-on-javascript-enhancement/
 https://www.kryogenix.org/code/browser/everyonehasjs.html
+
+
+## Deel 2: 💔 Breek het Web
+
+Het Web laten 'breken' door features van het platform bewust uit te zetten. Images, custom fonts, JavaScript, kleur, breedband internet.
+
+## Doel van deze opdracht
+
+Het doel van deze opdracht is om erachter komen dat je misschien aannames hebt die niet kloppen, en om je in te laten leven in de eindgebruiker.
