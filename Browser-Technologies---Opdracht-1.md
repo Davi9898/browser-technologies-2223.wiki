@@ -34,6 +34,11 @@ Voorbeelden hiervan zijn:
 
 Al met al is het dus een goed idee om Progressive Enhancement in acht te nemen wanneer je een website designed en developed.
 
+# Metafoor
+Een leuke metafoor die ik vond passen bij progressive Enhancement is het Matroesjka poppetje. Wanneer je een laagje van het poppetje afhaalt blijft er nog een poppetje over. Deze kan er anders uitzien maar doet inprincipe precies het zelfde. 
+
+![Group 4](https://user-images.githubusercontent.com/76910947/227210598-93329d26-fef6-4a59-a823-016b57c13db5.svg)
+
 
 ### Resources
 https://gds.blog.gov.uk/2013/10/21/how-many-people-are-missing-out-on-javascript-enhancement/
@@ -47,3 +52,4 @@ Het Web laten 'breken' door features van het platform bewust uit te zetten. Imag
 ## Doel van deze opdracht
 
 Het doel van deze opdracht is om erachter komen dat je misschien aannames hebt die niet kloppen, en om je in te laten leven in de eindgebruiker.
+Omdat ik deze week ziek ben onderzoek ik twee features zelf. Helaas kan ik de presentaties niet bijwonen. 
