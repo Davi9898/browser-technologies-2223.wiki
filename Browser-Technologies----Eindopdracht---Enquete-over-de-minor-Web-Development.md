@@ -30,5 +30,7 @@ START Enquete
 ## User story keuze onderbouwing
 Ik heb gekozen om de eindopdracht enquete invullen te maken omdat, ik denk dat ik hier veel van kan leren. Zelf heb ik nog niet zo super veel met forms en alles gewerkt dus lijkt dit me een leuke uitdaging. Ook lijkt me een mooie opdracht om Progressive Enhancement op toe te passen. Ik denk dat alle andere opdrachten meer interactieve visuele elementen verisen om de functionaliteiten van die apps te ondersteunen. Ik ben lerende maar ben nog lang niet een expert in webdevelopment. Hierom wil ik een realistisch doel opzetten voor me zelf en daarom heb ik gekozen voor deze user story.
 
-## 
+## Schetsen
+![23c7ddf6-b39f-42b2-b822-2f4ce80adc28](https://user-images.githubusercontent.com/76910947/227334919-80677df9-5138-4b26-be46-0ffd7f274489.jpg)
+
 
