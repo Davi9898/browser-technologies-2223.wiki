@@ -36,7 +36,7 @@ Ik heb twee eerste schetsen gemaakt om een beetje een globaal beeld te schetsen 
 
 ## Error validation
 Met de volgende manier kunnen we client side wanneer een input invalid ingevuld wordt een error message displayen. 
-```css
+```
 input:invalid ~ element {
 visibility: visible;
 }
