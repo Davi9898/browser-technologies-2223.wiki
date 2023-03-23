@@ -22,7 +22,7 @@ Het doel van deze opdracht is onderzoeken wat Progressive Enhancement is.
 Progressive enhancement is een design benadering in webdevelopment dat focus biedt op het bouwen van website die werken moeten werken voor iedereen.
 Het mag dus niet uitmaken of de gebruiker de website bezoekt met een telefoon of op een desktop. En ongeacht welke browser er gebruikt wordt. Je begint met het maken van een basic functionele website, en vervolgens voeg je meer geadvanceerdere features toe en functionaliteit boven op de vorige laag. Maar de basic website moet dus altijd te bedienen zijn door de gebruiker. De eerste laag kan zijn HTML, de tweede laag CSS en de derde laag JavaScript. Door dit toe te passen kunnen we er voor zorgen dat de websites die we maken altijd toegankelijk zijn voor onze gebruikers.
 
-Voorbeelden hier van zijn:
+Voorbeelden hiervan zijn:
 * Als de HTTP request voor de JavaScript succeed: Als de connectie weggaat voordat JavaScript geladen is, dan is er dus geen JavaScript.
 * Corporate Firewall die JavaScript blokkeert
 * ISP or Mobile Operator onderbreken soms JavaScript. Ze voegen soms ads toe aan je script en blocken jQuery of Comcast
