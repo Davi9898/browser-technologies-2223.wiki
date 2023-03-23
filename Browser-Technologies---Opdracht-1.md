@@ -20,7 +20,7 @@ Het doel van deze opdracht is onderzoeken wat Progressive Enhancement is.
 
 ### Leg in eigen woorden uit wat Progressive Enhancement is en geef voorbeelden
 Progressive enhancement is een design benadering in webdevelopment dat focus biedt op het bouwen van website die werken moeten werken voor iedereen.
-Het mag dus niet uitmaken of de gebruiker de website bezoekt met een telefoon of op een desktop. En ongeacht welke browser er gebruikt wordt.
+Het mag dus niet uitmaken of de gebruiker de website bezoekt met een telefoon of op een desktop. En ongeacht welke browser er gebruikt wordt. Je begint met het maken van een basic functionele website, en vervolgens voeg je meer geadvanceerdere features toe en functionaliteit boven op de vorige laag. Maar de basic website moet dus altijd te bedienen zijn door de gebruiker. De eerste laag kan zijn HTML, de tweede laag CSS en de derde laag JavaScript. Door dit toe te passen kunnen we er voor zorgen dat de websites die we maken altijd toegankelijk zijn voor 
 
 Voorbeelden hier van zijn:
 * Als de HTTP request voor de JavaScript succeed: Als de connectie weggaat voordat JavaScript geladen is, dan is er dus geen JavaScript.
@@ -28,6 +28,11 @@ Voorbeelden hier van zijn:
 * ISP or Mobile Operator onderbreken soms JavaScript. Ze voegen soms ads toe aan je script en blocken jQuery of Comcast
 * Microbrowsers: Als iemand jouw URL in een microbrowser plakt en er moet een preview getoond worden duurt jouw meerde MB client lang om te booten.
 * Sommige mensen hebben oprecht JavaScript uitstaan, bijvoorbeeld om veiligheidsredenen. Zo'n 1.1% van de mensen ontvangt niet de JavaScript enhancements.
+* Gebruikers hebben chrome's data saver aan wat er voor kan zorgen dat scripting disabled wordt
+* Chrome extensies kunnen invloed hebben op de DOM en op scripts(adblocker)
+* Support een browser je Js + Css wel. Er zijn soms nieuwere functies die niet op elk browser beschikbaar zijn.
+
+Al met al is het dus een goed idee om Progressive Enhancement in acht te nemen wanneer je een website designed en developed.
 
 
 ### Resources
