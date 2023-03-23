@@ -37,7 +37,8 @@ Al met al is het dus een goed idee om Progressive Enhancement in acht te nemen w
 # Metafoor
 Een leuke metafoor die ik vond passen bij progressive Enhancement is het Matroesjka poppetje. Wanneer je een laagje van het poppetje afhaalt blijft er nog een poppetje over. Deze kan er anders uitzien maar doet inprincipe precies het zelfde. 
 
-![Group 4 (1)](https://user-images.githubusercontent.com/76910947/227212087-02a716bf-b642-4263-ba95-af29f470c206.svg)
+
+![Group 4 (2)](https://user-images.githubusercontent.com/76910947/227212286-8cb87a2c-eeb1-43e5-9d2b-b2be42321bad.svg)
 
 
 
