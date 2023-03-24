@@ -2,7 +2,7 @@
 
 ## Vereisten voor de Enquete
 
-- Studentgegevens (naam + nummer) verplicht **INPUT**
+- Studentgegevens (naam + nummer) verplicht **INPUT** (Pattern bij studentnr toevoegen met RegEx)
 
 START Enquete
 
