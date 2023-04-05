@@ -34,11 +34,4 @@ Ik heb gekozen om de eindopdracht enquete invullen te maken omdat, ik denk dat i
 Ik heb twee eerste schetsen gemaakt om een beetje een globaal beeld te schetsen van hoe het design er uit komt te zien. Zoals te zien valt worden er buttons gebruikt om naar voren en naar achter in het proces te bewegen. Hierdoor kan de gebruiker ook eventjes een stap overslaan.
 ![23c7ddf6-b39f-42b2-b822-2f4ce80adc28](https://user-images.githubusercontent.com/76910947/227334919-80677df9-5138-4b26-be46-0ffd7f274489.jpg)
 
-## Error validation
-Met de volgende manier kunnen we client side wanneer een input invalid ingevuld wordt een error message displayen. 
-```
-input:invalid ~ element {
-visibility: visible;
-}
-```
 
